@@ -44,7 +44,7 @@ Iframe tools can interact with staircase using HTML5 Cross-document messaging. W
 Iframe tools probably also exist as standalone apps, but to communicate with staircase, they'll need to expose their relevant data and messages. Compare the show-list tool's [standalone app](https://github.com/intermine-tools/show-list-tool/blob/master/index.html) and its [tool.html](https://github.com/intermine-tools/show-list-tool/blob/master/tool.html). `tool.html` is designed to communicate with staircase using jsChannel.
 
 ### IFrames interacting with the application
-Using the show-list tool as an example: When the user interacts with items in a tool, the tool emits a "has" message to tell the other components in the application what is going on. 
+Using the show-list tool as an example: When the user interacts with items in a tool, the tool emits a "has" message to tell the other components in the application what is going on. Components that contain a "handles" config that matches the "has" message will be notified of the new data.
 
 >For example, when an item is selected in the show-list tool (e.g., the gene CG42269), the tool will say it has `items` (an array: `[CG42269]`) and it has an `item` (just `CG42269`, no array) as well. Staircase handles "has" messages by passing them on to tools present on the page that 'handle' that type of message item. A tool in the next steps sidebar might 'handle' an `items` by offering to export them as a list, and it might offer to handle a single `item` by showing you a report page for CG42269.
 >
