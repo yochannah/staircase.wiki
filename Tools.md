@@ -36,7 +36,7 @@ Here's the [show-list tool](https://github.com/intermine-tools/show-list-tool)'s
 
 `heading`: The header for the container around the app.
 
-`src`: (IFrame only) the URL where the standalone app exists. Note that in order for the app to interaction successfully with staircase, this needs to be a special URL that has been set up to send JSChannel messages. Compare the show-list tool's [standalone app](https://github.com/intermine-tools/show-list-tool/blob/master/index.html) and its `[tool.html](https://github.com/intermine-tools/show-list-tool/blob/master/tool.html)`. `tool.html` is designed to communicate with staircase using jsChannel.
+`src`: (IFrame only) the URL where the standalone app exists. Note that in order for the app to interaction successfully with staircase, this needs to be a special URL that has been set up to send JSChannel messages. Compare the show-list tool's [standalone app](https://github.com/intermine-tools/show-list-tool/blob/master/index.html) and its [tool.html](https://github.com/intermine-tools/show-list-tool/blob/master/tool.html). `tool.html` is designed to communicate with staircase using jsChannel.
 
 ##Iframe
 Iframe tools can interact with staircase using HTML5 Cross-document messaging. We use the [JSChannel library](http://mozilla.github.io/jschannel/docs/) to make things easier.
