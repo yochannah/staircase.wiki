@@ -16,7 +16,7 @@ An Iframe or native tool has its config folder in `resources/tools`. The only es
 
 ### `tool.json`
 This describes how the tool interacts with staircase and its environment.
-Here's the show-list tool's tool.json file:
+Here's the show-list tool's [tool.json](https://github.com/intermine-tools/show-list-tool) file:
 
     {
       "capabilities": ["now", "provider", "next"],
